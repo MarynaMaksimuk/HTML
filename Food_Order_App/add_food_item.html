@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Add FoodItem</h1>
+    <hr />
+    <form action="view_fooditems.html" method="post">
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="2"><b>FoodItem Information</b></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><label for="fooditem_name" >FoodItem Name:</label></td>
+                    <td><input type="text" id="fooditem_name" /></td>
+                </tr>
+                <tr>
+                    <td><label for="fooditem_description">FoodItem Description</label></td>
+                    <td><textarea id="fooditem_description" rows="5"></textarea></td>
+                </tr>
+                <tr>
+                    <td><label for="available">Available?</label></td>
+                    <td><input type="checkbox" id="available"/></td>
+                </tr>
+                <tr>
+                    <td><label for="vegeterian">Vegeterian?</label></td>
+                    <td><input type="checkbox" id="vegeterian"/></td>
+                </tr>
+                <tr>
+                    <td><label for="category">Category:</label></td>
+                    <td><select id="category">
+                        <option selected>Pasta</option>
+                        <option>Meat</option>
+                        <option>Salad</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td><label for="cuisine">Cuisine:</label></td>
+                    <td><select id="cuisine">
+                        <option selected>Italian</option>
+                        <option>Mediterranean</option>
+                        <option>Turkish</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td><label for="image_url">Image URL:</label></td>
+                    <td><input type="text" id="image_url"/></td>
+                </tr>
+                <tr>
+                    <td><button type="reset">Discart</button></td>
+                    <td><button type="submit">Save</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </form>
+</body>
+</html>
